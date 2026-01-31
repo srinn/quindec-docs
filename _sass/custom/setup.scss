@@ -7,15 +7,17 @@ $noctua-accent:      #A6192E; // Chromax 라인업의 레드 포인트 (선택 �
 
 // Just the Docs 변수 덮어쓰기
 $body-background-color: $noctua-cream;
-$sidebar-color: $noctua-brown-dark;
+$sidebar-color: #F2E5D5;           // 사이드바 기본 텍스트를 밝은 크림색으로 (Noctua Beige보다 밝게)
 $sidebar-color-dark: $noctua-brown-dark;
 $link-color: $noctua-brown-light;
-$nav-child-link-color: $noctua-brown-light;
+$nav-child-link-color: #D1B594;    // 하위 메뉴는 중간 베이지색
+$border-color: rgba($noctua-beige, 0.2); // 흰 선을 아주 연한 베이지색으로 변경하여 눈에 띄지 않게 함
 
 // 상단 헤더 및 검색창 버튼
-$search-background-color: #ffffff;
+$search-background-color: #A6192E;
 $table-header-color: $noctua-beige;
 
 // 버튼 및 강조색
 $btn-primary-color: $noctua-brown-light;
 $feedback-color: $noctua-brown-dark;
+
