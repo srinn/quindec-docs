@@ -1,0 +1,21 @@
+// Noctua Color Palette
+$noctua-brown-dark:  #48322F; // 진한 갈색 (팬 프레임)
+$noctua-brown-light: #734F41; // 중간 갈색
+$noctua-beige:       #D1B594; // 메인 베이지 (팬 날개)
+$noctua-cream:       #F2E5D5; // 밝은 크림색 (배경)
+$noctua-accent:      #A6192E; // Chromax 라인업의 레드 포인트 (선택 사항)
+
+// Just the Docs 변수 덮어쓰기
+$body-background-color: $noctua-cream;
+$sidebar-color: $noctua-brown-dark;
+$sidebar-color-dark: $noctua-brown-dark;
+$link-color: $noctua-brown-light;
+$nav-child-link-color: $noctua-brown-light;
+
+// 상단 헤더 및 검색창 버튼
+$search-background-color: #ffffff;
+$table-header-color: $noctua-beige;
+
+// 버튼 및 강조색
+$btn-primary-color: $noctua-brown-light;
+$feedback-color: $noctua-brown-dark;
