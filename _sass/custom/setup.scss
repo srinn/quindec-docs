@@ -1,23 +1,65 @@
-// Noctua Color Palette
-$noctua-brown-dark:  #48322F; // 진한 갈색 (팬 프레임)
-$noctua-brown-light: #734F41; // 중간 갈색
-$noctua-beige:       #D1B594; // 메인 베이지 (팬 날개)
-$noctua-cream:       #F2E5D5; // 밝은 크림색 (배경)
-$noctua-accent:      #A6192E; // Chromax 라인업의 레드 포인트 (선택 사항)
+/* _sass/custom/setup.scss */
+
+$noctua-dark: #483129;    /* Noctua Dark Brown */
+$noctua-accent: #82503C;  /* Secondary Brown */
+$noctua-beige: #D9C8B1;   /* Light Beige (Background) */
+$noctua-cream: #F2E6D8;   /* Light Cream (Paper) */
+$noctua-text: #2D1E17;    /* Deep Brown for Text */
 
 // Just the Docs 변수 덮어쓰기
-$body-background-color: $noctua-cream;
-$sidebar-color: #F2E5D5;           // 사이드바 기본 텍스트를 밝은 크림색으로 (Noctua Beige보다 밝게)
-$sidebar-color-dark: $noctua-brown-dark;
-$link-color: $noctua-brown-light;
-$nav-child-link-color: #D1B594;    // 하위 메뉴는 중간 베이지색
-$border-color: rgba($noctua-beige, 0.2); // 흰 선을 아주 연한 베이지색으로 변경하여 눈에 띄지 않게 함
+$body-background-color: $noctua-beige;
+$sidebar-color: $noctua-dark;
+$link-color: $noctua-accent;
+$code-background-color: $noctua-cream;
 
-// 상단 헤더 및 검색창 버튼
-$search-background-color: #A6192E;
-$table-header-color: $noctua-beige;
+/* 테마 상세 스타일링 */
+body {
+  background-color: $noctua-beige;
+  color: $noctua-text;
+  font-family: "Inter", -apple-system, blinkmacsystemfont, "Segoe UI", roboto, helvetica, arial, sans-serif;
+}
 
-// 버튼 및 강조색
-$btn-primary-color: $noctua-brown-light;
-$feedback-color: $noctua-brown-dark;
+// 사이드바 (초콜릿 감성)
+.side-bar {
+  background-color: $noctua-dark;
+  
+  .site-title {
+    color: $noctua-cream !important;
+    font-weight: 700;
+  }
+  
+  .nav-list-link {
+    color: rgba($noctua-cream, 0.8) !important;
+    &:hover, &.active {
+      color: #ffffff !important;
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+  }
+}
 
+// 메인 콘텐츠 영역 (가독성 중점)
+.main-content-wrap {
+  background-color: $noctua-cream; // 눈이 편안한 크림색 종이 질감
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  margin-top: 2rem;
+  padding: 2rem;
+}
+
+// 제목 (Header) 색상
+h1, h2, h3, h4 {
+  color: $noctua-dark;
+  border-bottom-color: $noctua-beige;
+}
+
+// 코드 블록
+code {
+  background-color: rgba($noctua-dark, 0.05);
+  color: $noctua-accent;
+}
+
+// 경고/정보 박스 (Callouts)
+.callout-info {
+  background-color: rgba($noctua-accent, 0.1);
+  border-left-color: $noctua-accent;
+}
